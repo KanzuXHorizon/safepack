@@ -1,0 +1,12 @@
+{
+  "name": "diff-fixture",
+  "version": "1.0.1",
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "dependencies": {
+    "left-pad": "1.0.0",
+    "new-risk": "1.0.0"
+  }
+}
+

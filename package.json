@@ -1,0 +1,57 @@
+{
+  "name": "safepack",
+  "version": "0.1.0",
+  "description": "Local-first supply-chain firewall for npm packages and GitHub Actions workflows.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KanzuXHorizon/safepack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KanzuXHorizon/safepack/issues"
+  },
+  "homepage": "https://github.com/KanzuXHorizon/safepack#readme",
+  "bin": {
+    "safepack": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "docs"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "smoke": "node ./dist/cli.js --help"
+  },
+  "keywords": [
+    "supply-chain",
+    "security",
+    "npm",
+    "github-actions",
+    "sandbox"
+  ],
+  "author": "KanzuXHorizon",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0",
+    "npm": ">=11.0.0"
+  },
+  "dependencies": {
+    "commander": "14.0.2",
+    "execa": "9.6.0",
+    "pacote": "21.0.4",
+    "tar": "7.5.16",
+    "tmp": "0.2.7",
+    "yaml": "2.9.0",
+    "zod": "4.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/tmp": "0.2.6",
+    "typescript": "5.9.3",
+    "vitest": "4.1.8"
+  }
+}

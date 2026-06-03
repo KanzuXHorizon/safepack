@@ -1,0 +1,19 @@
+{
+  "acceptedFindings": [
+    {
+      "ruleId": "lockfile.installScript",
+      "location": "package-lock.json:packages.node_modules/native-risk",
+      "reason": "Fixture native package reviewed for baseline behavior."
+    },
+    {
+      "ruleId": "lockfile.nonRegistrySource",
+      "location": "package-lock.json:packages.node_modules/git-risk",
+      "reason": "Fixture git source reviewed for baseline behavior."
+    },
+    {
+      "ruleId": "lockfile.missingIntegrity",
+      "location": "package-lock.json:packages.node_modules/no-integrity",
+      "reason": "Fixture missing integrity reviewed for baseline behavior."
+    }
+  ]
+}
